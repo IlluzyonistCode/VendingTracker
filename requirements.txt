@@ -1,0 +1,4 @@
+aiohttp
+aiosqlite
+maxapi
+python-dotenv
